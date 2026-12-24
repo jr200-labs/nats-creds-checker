@@ -4,7 +4,9 @@ FROM golang:${GOVERSION}-alpine AS builder
 ARG BUILD_ARCH=amd64
 ARG BUILD_OS=linux
 
-RUN apk update && apk add --no-cache git make
+# Track the maintained package revisions in the base image's Alpine repositories.
+# hadolint ignore=DL3018
+RUN apk add --no-cache git make
 
 WORKDIR /usr/src/app
 
@@ -22,6 +24,7 @@ FROM alpine:3
 LABEL org.opencontainers.image.source="https://github.com/jr200-labs/nats-creds-checker"
 LABEL org.opencontainers.image.description="NATS credential validation and reporting tool"
 
+# hadolint ignore=DL3018
 RUN apk add --no-cache ca-certificates
 
 COPY --from=builder /usr/local/bin/nats-creds-checker /usr/local/bin/nats-creds-checker
