@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/jr200-labs/nats-creds-checker/compare/v0.4.1...v0.4.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* build the release image with Go 1.26 ([#49](https://github.com/jr200-labs/nats-creds-checker/issues/49)) ([31323ef](https://github.com/jr200-labs/nats-creds-checker/commit/31323ef5269a4023bb8f22cc0addffd535902c39))
+
 ## [0.4.1](https://github.com/jr200-labs/nats-creds-checker/compare/v0.4.0...v0.4.1) (2026-12-26)
 
 
