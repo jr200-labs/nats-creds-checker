@@ -1,5 +1,4 @@
-ARG GOVERSION=1.25
-FROM golang:${GOVERSION}-alpine AS builder
+FROM golang:1.26-alpine AS builder
 
 ARG BUILD_ARCH=amd64
 ARG BUILD_OS=linux
